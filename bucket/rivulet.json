@@ -1,10 +1,10 @@
 {
   "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
-  "version": "0.65.0-alpha.343",
+  "version": "0.65.0-alpha.350",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/thoser666/Rivulet/releases/download/v0.65.0-alpha.343/rivulet-windows-x86_64-portable.zip",
-      "hash": "8436e3b3ccb872aee1e315b49ded5f13befebe401247a0f39fa7a0028a3d1e7e"
+      "url": "https://github.com/thoser666/Rivulet/releases/download/v0.65.0-alpha.350/rivulet-windows-x86_64-portable.zip",
+      "hash": "baac355ec203762f54f3c5790dceb70154d517580171962f1407c034eda62ac4"
     }
   },
   "architecture_note": "Windows x86_64 only; the release pipeline currently builds no arm64 Windows binaries.",
